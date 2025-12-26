@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>蓄力跳一跳 3D版 - 升级版</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- 引入 Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+
+    <div id="game-container"></div>
+
+    <div id="ui-layer">
+        <div id="header">
+            <div id="score-board">0</div>
+            <div id="level-board">Lv. 1</div>
+        </div>
+        <div id="tutorial">按住蓄力，松开跳跃<br><span style="font-size:14px; opacity:0.7">点击屏幕开启音效</span></div>
+        <div id="audio-tip">Sound On</div>
+    </div>
+
+    <div id="game-over-screen">
+        <h1>游戏结束</h1>
+        <p>得分: <span id="final-score">0</span></p>
+        <button id="restart-btn">再试一次</button>
+    </div>
+
+    <script type="module">
+        import { init } from './js/core/game.js';
+        // 初始化游戏
+        init();
+    </script>
+</body>
+</html>
